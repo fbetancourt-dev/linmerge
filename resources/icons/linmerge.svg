@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="docBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dce9f9"/>
+    </linearGradient>
+    <linearGradient id="diffBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffe580"/>
+      <stop offset="100%" stop-color="#f7c034"/>
+    </linearGradient>
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e04f1a"/>
+      <stop offset="55%" stop-color="#f57c00"/>
+      <stop offset="100%" stop-color="#ffc107"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Document page matching classic WinMerge icon -->
+  <path d="M38 12 H88 L112 36 V114 H38 Z" fill="url(#docBg)" stroke="#6883a6" stroke-width="3" stroke-linejoin="round" filter="url(#shadow)"/>
+  <!-- Folded top-right corner -->
+  <path d="M88 12 V36 H112 Z" fill="#bcd5f5" stroke="#6883a6" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Top code lines -->
+  <g stroke="#8fb0d6" stroke-width="3.2" stroke-linecap="round">
+    <line x1="48" y1="26" x2="80" y2="26"/>
+    <line x1="48" y1="35" x2="82" y2="35"/>
+    <line x1="48" y1="44" x2="100" y2="44"/>
+  </g>
+
+  <!-- Yellow diff band -->
+  <rect x="40" y="51" width="70" height="28" fill="url(#diffBand)"/>
+  <g stroke="#d49415" stroke-width="3" stroke-linecap="round">
+    <line x1="48" y1="59" x2="100" y2="59"/>
+    <line x1="48" y1="69" x2="94" y2="69"/>
+  </g>
+
+  <!-- Bottom code lines -->
+  <g stroke="#8fb0d6" stroke-width="3.2" stroke-linecap="round">
+    <line x1="48" y1="88" x2="100" y2="88"/>
+    <line x1="48" y1="97" x2="90" y2="97"/>
+    <line x1="48" y1="106" x2="98" y2="106"/>
+  </g>
+
+  <!-- Large classic orange-red merge arrow -->
+  <path d="M10 53 H38 V37 L68 65 L38 93 V77 H10 Z" fill="url(#arrowGrad)" stroke="#8c2d08" stroke-width="2.5" stroke-linejoin="round" filter="url(#shadow)"/>
+</svg>

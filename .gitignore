@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.user
+*.autosave
+compile_commands.json
+
+# OS files
+.DS_Store
+Thumbs.db

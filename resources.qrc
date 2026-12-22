@@ -1,0 +1,42 @@
+<RCC>
+  <qresource prefix="/">
+    <file>resources/icons/ToolbarEnabled32.png</file>
+    <file>resources/icons/new.bmp</file>
+    <file>resources/icons/open.bmp</file>
+    <file>resources/icons/save.bmp</file>
+    <file>resources/icons/undo.bmp</file>
+    <file>resources/icons/redo.bmp</file>
+    <file>resources/icons/refresh.bmp</file>
+    <file>resources/icons/cur_diff.bmp</file>
+    <file>resources/icons/first_diff.bmp</file>
+    <file>resources/icons/last_diff.bmp</file>
+    <file>resources/icons/prev_diff.bmp</file>
+    <file>resources/icons/next_diff.bmp</file>
+    <file>resources/icons/copy_left_to_right.bmp</file>
+    <file>resources/icons/copy_right_to_left.bmp</file>
+    <file>resources/icons/l2r_next.bmp</file>
+    <file>resources/icons/r2l_next.bmp</file>
+    <file>resources/icons/all_right.bmp</file>
+    <file>resources/icons/all_left.bmp</file>
+    <file>resources/icons/options.bmp</file>
+    <file>resources/icons/Merge.ico</file>
+    <file>resources/icons/linmerge.png</file>
+    <file>resources/icons/MergeDoc.ico</file>
+    <file>resources/icons/MergeDir.ico</file>
+    <file>resources/icons/equalfile.ico</file>
+    <file>resources/icons/notequalfile.ico</file>
+    <file>resources/icons/lmissing.ico</file>
+    <file>resources/icons/rmissing.ico</file>
+    <file>resources/icons/splash.png</file>
+    <file>resources/ColorSchemes/Default.ini</file>
+    <file>resources/ColorSchemes/Modern.ini</file>
+    <file>resources/ColorSchemes/Midnight.ini</file>
+    <file>resources/ColorSchemes/Solarized Dark.ini</file>
+    <file>resources/ColorSchemes/Solarized Light.ini</file>
+    <file>resources/ColorSchemes/Twilight.ini</file>
+    <file>resources/ColorSchemes/VS Dark.ini</file>
+    <file>resources/ColorSchemes/Monokai.ini</file>
+    <file>resources/ColorSchemes/Dracula.ini</file>
+    <file>resources/ColorSchemes/One Dark.ini</file>
+  </qresource>
+</RCC>
