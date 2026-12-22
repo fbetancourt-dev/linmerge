@@ -30,3 +30,15 @@ ctest --test-dir build --output-on-failure
 ```bash
 cmake --install build --prefix ~/.local
 ```
+
+## Screenshots
+
+| Mode | Preview |
+|---|---|
+| **2-Way File Diff** | ![2-Way File Diff](docs/screenshots/01_file_diff_2way.png) |
+| **3-Way File Diff** | ![3-Way File Diff](docs/screenshots/02_file_diff_3way.png) |
+| **2-Way Directory Compare** | ![Directory Compare](docs/screenshots/03_dir_diff_2way.png) |
+| **Image Diff** | ![Image Diff](docs/screenshots/04_image_diff.png) |
+| **Binary Hex Diff** | ![Hex Diff](docs/screenshots/05_hex_diff.png) |
+| **Table / CSV Diff** | ![Table Diff](docs/screenshots/06_table_diff.png) |
+
