@@ -42,3 +42,8 @@ cmake --install build --prefix ~/.local
 | **Binary Hex Diff** | ![Hex Diff](docs/screenshots/05_hex_diff.png) |
 | **Table / CSV Diff** | ![Table Diff](docs/screenshots/06_table_diff.png) |
 
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.
+
+
